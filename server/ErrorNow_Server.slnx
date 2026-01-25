@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ErrorNow_Server/ErrorNow_Server.vcxproj" Id="6afbf57c-3428-4da2-82a1-561a12e5663a" />
+</Solution>

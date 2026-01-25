@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\VertexShader.obj",
+            "outputs": [
+                "x64\\Debug\\VertexShader.h_CD3ABCD58A409AB.ifc.dt.module.json",
+                "x64\\Debug\\VertexShader.h_CD3ABCD58A409AB.ifc.dt.d.json",
+                "x64\\Debug\\VertexShader.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\pilet\\Documents\\ErrorNow_Server\\ErrorNow_Server\\VertexShader.h",
+                    "source-path": "c:\\users\\pilet\\documents\\errornow_server\\errornow_server\\vertexshader.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
